@@ -1,0 +1,16 @@
+:root{color-scheme:dark;--bg:#14181c;--panel:#1b2127;--line:#313a43;--text:#e8edf1;--mute:#a1adb8;--acc:#f2b134}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 "IBM Plex Sans",system-ui,sans-serif}
+a{color:var(--acc)}header,main,footer{max-width:1040px;margin:auto;padding:16px 20px}
+header,nav,.row{display:flex;gap:16px;flex-wrap:wrap;align-items:center}header{justify-content:space-between;border-bottom:1px solid var(--line)}
+.logo{display:flex;gap:10px;align-items:center;color:var(--text);font-weight:700;text-decoration:none}
+h1{font-size:clamp(1.8rem,5vw,2.8rem);line-height:1.15;margin:.6em 0 .3em}h2{margin-top:2em}.lead,.grid p,.crumb{color:var(--mute)}
+article,.lead{max-width:70ch}.tool{background:var(--panel);border:1px solid var(--line);padding:16px}
+.drop{display:block;padding:36px 16px;text-align:center;cursor:pointer;border:1px dashed var(--mute);background:linear-gradient(var(--acc),var(--acc)) 0 0/24px 3px no-repeat,linear-gradient(var(--acc),var(--acc)) 0 0/3px 24px no-repeat,linear-gradient(var(--acc),var(--acc)) 100% 100%/24px 3px no-repeat,linear-gradient(var(--acc),var(--acc)) 100% 100%/3px 24px no-repeat}
+.drop.over{border-color:var(--acc)}.drop input{display:block;margin:12px auto 0;max-width:100%}
+.row{margin:12px 0}input,select,button,.btn{font:inherit;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:3px;padding:8px 12px}input[type=number]{width:110px}
+button,.btn{cursor:pointer;text-decoration:none}.primary,.btn{background:var(--acc);color:#14181c;border-color:var(--acc);font-weight:600}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}button:disabled{opacity:.5}[hidden]{display:none!important}
+canvas{max-width:100%;max-height:60vh;display:block}.cropping{touch-action:none;cursor:crosshair}
+.grid{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:0 24px}.grid li{border-top:1px solid var(--line);padding:12px 0}
+.ad{margin:24px 0;text-align:center;color:var(--mute);padding:8px;border-block:1px solid var(--line)}.ad small{display:block}.ad iframe{border:0;max-width:100%}
+footer{border-top:1px solid var(--line);margin-top:48px;font-size:.9rem}
